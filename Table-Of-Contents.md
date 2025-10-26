@@ -1,0 +1,1 @@
+* [Home](https://github.com/PUT-CS/aemm/wiki/home)
