@@ -1,7 +1,6 @@
 # AEMM Wiki
 
-AEMM is a Content Management System created by Michał Miłek and Sebastian Nowak for the "Content Management Systems" class at PUT.
-
+AEMM to system zarządzania treścią inspirowany Adobe Experience Managerem.
 
 ## Table of Contents
 1. [Home](https://github.com/PUT-CS/aemm/wiki/Home)
