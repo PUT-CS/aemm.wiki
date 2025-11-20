@@ -20,5 +20,5 @@
 
 ## Ways of Working
 * GitHub - VC
-* GitHub Issues - Tickety
+* GitHub Issues - Tickets
 * GitHub Actions - CI
