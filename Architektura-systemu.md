@@ -1,9 +1,9 @@
 ## Technology Stack
 ### Backend
 * Typescript
-* Express.js - web framework
-* SQLite3 - database
-* Docker - deployment
+* Express.js - Web framework
+* SQLite3 - Database
+* Docker - Deployment
 ### Frontend
 * Typescript + JSX
 * React - UI library
@@ -13,16 +13,13 @@
 * Tailwind CSS - CSS in JS, utility classes
 * Docker - deployment
 
-## Deployment
-AEMM is meant to be self-hosted. Docker Images can be downloaded from GitHub.
-
 ## Tools
-* Taskfile - Task runner for developers
-* Prettier - Typescript formatter
-* ESLint - Typescript linter
+* Prettier - Formatter
+* ESLint - Linter
 * Docker compose - Defining and running multi-container applications
+* Taskfile - Task runner for developers
 
 ## Ways of Working
-* GitHub - version control
-* GitHub Issues - tickets
+* GitHub - VC
+* GitHub Issues - Tickety
 * GitHub Actions - CI
