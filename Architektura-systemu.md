@@ -1,9 +1,4 @@
 ## Technology Stack
-### Backend
-* Typescript
-* Express.js - Web framework
-* SQLite3 - Database
-* Docker - Deployment
 ### Frontend
 * Typescript + JSX
 * React - UI library
@@ -12,7 +7,11 @@
 * Shadcn - Headless UI component collection
 * Tailwind CSS - CSS in JS, utility classes
 * Docker - deployment
-
+### Backend
+* Typescript
+* Express.js - Web framework
+* SQLite3 - Database
+* Docker - Deployment
 ## Tools
 * Prettier - Formatter
 * ESLint - Linter
