@@ -1,1 +1,1 @@
-<img width="791" height="449" alt="obraz" src="https://github.com/user-attachments/assets/8df79063-c967-4b1b-9edc-30cade460092" />
+<img width="<img width="791" height="449" alt="Diagram UML(2)" src="https://github.com/user-attachments/assets/34b1f74f-09a5-40a5-ae8e-87ede40f24af" />
