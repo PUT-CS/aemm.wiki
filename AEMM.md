@@ -6,7 +6,7 @@ Stworzony jako projekt na przedmiot Systemy Zarządzania Treścią - PUT 2025/20
 * Michał Miłek - 151824
 * Sebastian Nowak - 152065
 
-## Table of Contents
+## Spis Treści
 1. [Home](https://github.com/PUT-CS/aemm/wiki/Home)
 2. [Charakterystyka ogólna](https://github.com/PUT-CS/aemm/wiki/Charakterystyka-og%C3%B3lna-projektu)
 3. [Wymagania](https://github.com/PUT-CS/aemm/wiki/Wymagania)
