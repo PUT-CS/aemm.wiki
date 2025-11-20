@@ -1,4 +1,4 @@
-# Wymagania funkcjonalne
+# Funkcjonalne
 
 1. **Zarządzanie treścią**
 - Tworzenie, edycja i usuwanie treści (strony, artykuły, wpisy).
@@ -15,7 +15,7 @@
 3. **Prezentacja**
 - Dostępne motywy i możliwość ich zmiany.
 
-# Wymagania niefunkcjonalne
+# Pozafunkcjonalne
 
 1. **Wydajność**
 - Strona publiczna ładuje się w ≤ 1 s dla typowej zawartości.
