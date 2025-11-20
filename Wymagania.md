@@ -18,8 +18,8 @@
 # Pozafunkcjonalne
 
 1. **Wydajność**
-- Strona publiczna ładuje się w ≤ 1 s dla typowej zawartości.
-- Operacje w panelu administracyjnym wykonują się w ≤ 1,5 s.
+- Strona publiczna ładuje się w < 1 s dla typowej zawartości.
+- Operacje w panelu administracyjnym wykonują się w < 1,5 s.
 
 2. **Bezpieczeństwo**
 - HTTPS w środowisku produkcyjnym.
